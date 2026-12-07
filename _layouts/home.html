@@ -1,26 +1,26 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% seo %}
-  <link rel="icon" type="image/png" href="{{ '/assets/images/seals/dov.png' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
-  {% feed_meta %}
-  <script defer src="{{ '/assets/js/main.js' | relative_url }}"></script>
-  {% if jekyll.environment == 'production' and site.google_analytics %}{% include analytics.html %}{% endif %}
-</head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="terminal-bar">
-    <a href="{{ '/' | relative_url }}">DOV / Terminal</a>
-    <span>Public network · 2030</span>
-  </header>
-  <main id="main">{{ content }}</main>
-  <footer class="terminal-bar terminal-footer">
-    <a href="{{ '/' | relative_url }}">Terminal index</a>
-    <span>Year Zero · An interactive work of fiction</span>
-  </footer>
-  <div id="fragment-status" class="fragment-status" role="status"></div>
-</body>
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Department of Virtue</title>
+        {%- seo -%}
+        <link rel="icon" type="image/png" href="{{ "/assets/images/seals/dov.png" | relative_url }}">
+        <link rel="stylesheet" href="{{ "/assets/css/style.css" | relative_url }}">
+        {%- feed_meta -%}
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Electrolize&display=swap" rel="stylesheet">
+
+        {%- if jekyll.environment == 'production' and site.google_analytics -%}
+            {%- include analytics.html -%}
+        {%- endif -%}
+    </head>
+    <body>
+        {{ content }}
+    </body>
+
+    <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
 </html>

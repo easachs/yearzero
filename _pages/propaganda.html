@@ -1,23 +1,73 @@
 ---
 layout: home
-title: Public notices
 permalink: /propaganda
 ---
-<div class="page-background propaganda-bg" aria-hidden="true"></div>
-<section class="record-panel notices">
-  <p class="eyebrow">Department of Virtue · Public notices</p>
-  <h1>Public notices</h1>
-  <p>The scheduled notices were restored from a cache. Unscheduled copies were retained for comparison.</p>
-  <div class="notice-grid">
-  {% assign official = 'New Doctrine public notice|Public notice for state compliance|Public reporting notice|Department communications notice' | split: '|' %}
-  {% assign intercepted = 'Intercepted variant of the New Doctrine notice|Intercepted variant of the compliance notice|Intercepted variant of the reporting notice|Intercepted variant of the communications notice' | split: '|' %}
-  {% for number in (1..4) %}
-    <figure class="poster-container" data-official="{{ official[forloop.index0] }}" data-intercepted="{{ intercepted[forloop.index0] }}">
-      <img src="{{ '/assets/images/propaganda/0' | append: number | append: '.jpg' | relative_url }}" alt="{{ official[forloop.index0] }}">
-      <figcaption><button type="button" aria-pressed="false" hidden>Show intercepted copy</button></figcaption>
-    </figure>
-  {% endfor %}
-  </div>
-  <p><a href="{{ '/truth' | relative_url }}">Open the intercepted broadcast transcript →</a></p>
-</section>
-<script defer src="{{ '/assets/js/propaganda.js' | relative_url }}"></script>
+<div class="page-background propaganda-bg"></div>
+<div class="content-wrapper">
+    <div class="propaganda">
+        <div class="header">
+            <a href="{{ site.baseurl }}/">
+                <img src="{{ site.baseurl }}/assets/images/seals/dov.png" alt="Department of Virtue Seal" class="seal">
+            </a>
+            <div class="title">
+                <h2>DEPARTMENT OF <span class="echo3">VIRTUE</span></h2>
+                <p class="subtitle">PROPAGANDA ARCHIVE</p>
+                <p class="warning">[AUTHORIZED VIEWING ONLY]</p>
+            </div>
+        </div>
+        <div class="propaganda-grid">
+            <div class="poster-container">
+                <img src="{{ site.baseurl }}/assets/images/propaganda/01.jpg" alt="Department of Virtue Poster">
+                <div class="poster-overlay">
+                    <h3>THE NEW DOCTRINE IS SALVATION</h3>
+                    <p>The New Doctrine is the path to salvation. Follow it and you will find peace.</p>
+                </div>
+            </div>
+            <div class="poster-container">
+                <img src="{{ site.baseurl }}/assets/images/propaganda/02.jpg" alt="Department of Virtue Poster">
+                <div class="poster-overlay">
+                    <h3>VIRTUE IS STRENGTH</h3>
+                    <p>Virtue is strength. Follow the New Doctrine and you will be strong.</p>
+                </div>
+            </div>
+            <div class="poster-container">
+                <img src="{{ site.baseurl }}/assets/images/propaganda/03.jpg" alt="Department of Virtue Poster">
+                <div class="poster-overlay">
+                    <h3>REPORT SUSPICIOUS ACTIVITY</h3>
+                    <p>Report suspicious activity to the Department of Virtue. They will reward you for your vigilance.</p>
+                </div>
+            </div>
+            <div class="poster-container">
+                <img src="{{ site.baseurl }}/assets/images/propaganda/04.jpg" alt="Department of Virtue Poster">
+                <div class="poster-overlay">
+                    <h3>OFFICIAL TRUTH</h3>
+                    <p>The Department of Virtue protects your mind from dangerous thoughts.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="resistance-hack">
+            <div class="hack-content">
+                <h2>TRANSMISSION <span class="echo3">INTERCEPTED</span></h2>
+                <div class="resistance-message">
+                    <h3>JOIN THE RESISTANCE</h3>
+                    <p>1. Disable your safety band [Tutorial in Sector 9 terminals]</p>
+                    <p>2. Clear your StateNet history</p>
+                    <p>3. <span class="echo2">[ REDACTED ]</span></p>
+                    <p>4. [ REDACTED ]</p>
+                    <p>5. Remember who you were</p>
+                    <p>WARNING: The Department of Virtue monitors all communications.</p>
+                    <p>Use secure channels only. Trust no one. Question <span class="echo">everything.</span></p>
+                    <p>Together, we can bring down the New Doctrine. The revolution begins in the mind.</p>
+                    <div class="hack-warning">
+                        [SIGNAL TRACE IN PROGRESS...]
+                        <br>
+                        [TRANSMISSION TERMINATES IN <span class="countdown">20</span>]
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="{{ '/assets/js/propaganda.js' | relative_url }}"></script>

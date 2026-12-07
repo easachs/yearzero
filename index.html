@@ -1,32 +1,40 @@
 ---
 layout: home
-title: Department of Virtue
-description: A fictional government terminal and a set of records someone tried to erase.
 ---
-<div class="page-background index-bg" aria-hidden="true"></div>
-<div class="terminal-index">
-  <header class="terminal-intro">
-    <img src="{{ '/assets/images/seals/dov.png' | relative_url }}" alt="" width="88" height="88">
-    <div>
-      <p class="eyebrow">Department of Virtue · Registry 01</p>
-      <h1>Public records terminal</h1>
-      <p>Some records may contain discrepancies from the period preceding network restoration. Refer to the original entry where available.</p>
+<div class="page-background index-bg"></div>
+<div class="content-wrapper">
+    <div class="index">
+        <div class="department-seal">
+            <img src="{{ site.baseurl }}/assets/images/seals/dov.png" alt="Department of Virtue Seal" class="seal">
+            <div class="seal-text">
+                <h1><span class="echo">DEPARTMENT</span> OF <span class="echo2">VIRTUE</span></h1>
+                <p class="status">[NEURAL COMPLIANCE SYSTEM: <span class="status-text">ACTIVE</span>]</p>
+            </div>
+        </div>
+
+        <div class="links">
+            <div>
+                <h2><span class="echo">AUTHORIZED</span> ACCESS</h2>
+                <a href="{{ site.baseurl }}/surveillance"><span class="echo2">Panopticon:</span> Sector Surveillance</a>
+                <a href="{{ site.baseurl }}/propaganda">Doctrine: Mass Persuasion</a>
+                <a href="{{ site.baseurl }}/collapse">Event Horizon: The <span class="echo">Collapse Report</span></a>
+                <a href="{{ site.baseurl }}/initiative">Enclave: Path to Elevation</a>
+            </div>
+
+            <div class="restricted">
+                <h2><span class="echo2">RESTRICTED</span> ACCESS</h2>
+                <a href="{{ site.baseurl }}/truth" class="classified">Access Point 01: The <span class="echo2">Truth</span></a>
+                <a href="{{ site.baseurl }}/classified" class="classified">Black Tapes: Classified Files</a>
+                <a href="{{ site.baseurl }}/memories" class="hidden" id="memories">The Persistence of Memory</a>
+            </div>
+        </div>
+
+        <div class="neural-status">
+            <p>NEURAL LINK STATUS: <span class="status-text">CONNECTED</span></p>
+            <p>SAFETY BAND: <span class="status-text">ACTIVE</span></p>
+            <p>THOUGHT MONITORING: <span class="status-text">ENABLED</span></p>
+        </div>
     </div>
-  </header>
-  <nav class="directory" aria-label="Records directory">
-    <section>
-      <h2>Department records</h2>
-      <a href="{{ '/surveillance' | relative_url }}"><span>01</span> Sector surveillance</a>
-      <a href="{{ '/propaganda' | relative_url }}"><span>02</span> Public notices</a>
-      <a href="{{ '/collapse' | relative_url }}"><span>03</span> The Collapse report</a>
-      <a href="{{ '/initiative' | relative_url }}"><span>04</span> Enclave intake</a>
-    </section>
-    <section>
-      <h2>Unverified records</h2>
-      <a href="{{ '/truth' | relative_url }}"><span>U1</span> Intercepted broadcast</a>
-      <a href="{{ '/classified' | relative_url }}"><span>U2</span> Classified files</a>
-      <a href="{{ '/memories' | relative_url }}" id="memories" hidden><span>U3</span> Recovered fragments <small id="fragment-count"></small></a>
-    </section>
-  </nav>
-  <noscript><p>JavaScript is required to recover and read the hidden fragments. The public records are available above.</p></noscript>
 </div>
+
+<script src="{{ '/assets/js/index.js' | relative_url }}"></script>

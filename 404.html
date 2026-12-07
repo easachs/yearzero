@@ -1,11 +1,32 @@
 ---
 layout: home
-title: Record unavailable
 permalink: /404.html
+js: 404.js
 ---
-<article class="record-panel">
-  <p class="eyebrow">Registry / 404</p>
-  <h1>Record unavailable</h1>
-  <p>This address does not return a record from the public terminal.</p>
-  <p><a href="{{ '/' | relative_url }}">Return to the terminal index</a></p>
-</article>
+<div class="page-background notfound-bg"></div>
+<div class="content-wrapper">
+    <div class="error">
+        <a href="{{ site.baseurl }}/">
+            <img src="{{ site.baseurl }}/assets/images/seals/dov.png" alt="Department of Virtue Seal" class="seal">
+        </a>
+        <div class="error-content">
+            <h1>[ERROR CODE 404]</h1>
+            <div class="error-message">
+                <p>CITIZEN ALERT: You have attempted to access <span class="echo3">a</span> non-existent file.</p>
+                <p>This <span class="echo">violation</span> has been logged.</p>
+                <p class="warning">Your neural compliance score has been adjusted.</p>
+            </div>
+            <div class="status-report">
+                <p>STATUS: Access Denied</p>
+                <p>LOCATION: Unknown Sector</p>
+                <p>TIMESTAMP: <span class="timestamp">--:--:--</span></p>
+            </div>
+            <div class="instructions">
+                <p>Return to an authorized zone immediately.</p>
+                <p>Further violations will result in re-education.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="{{ '/assets/js/404.js' | relative_url }}"></script>

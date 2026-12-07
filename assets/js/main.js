@@ -1,42 +1,76 @@
-const fragmentIds = ['fragment_01', 'fragment_02', 'fragment_03', 'fragment_04'];
+// Set up echo text effect
+document.querySelectorAll('.echo, .echo2, .echo3').forEach(el => {
+    el.setAttribute('data-text', el.textContent);
+});
 
-function hasFragment(id) {
-    try {
-        if (localStorage.getItem(id) === 'true') return true;
-    } catch {
-        // Session state can also bridge a page navigation.
-    }
-    try {
-        return sessionStorage.getItem(id) === 'true';
-    } catch {
-        return false;
+// Create floating elements
+function createFloatingElement(content, parent) {
+    const element = document.createElement('div');
+    element.className = 'coordinates';
+    element.textContent = typeof content === 'function' ? content() : content;
+    element.style.left = Math.random() * (window.innerWidth - 100) + 'px';
+    element.style.top = Math.random() * (window.innerHeight - 20) + 'px';
+
+    const parentClass = document.querySelector(parent);
+    if (parentClass) {
+        parentClass.appendChild(element);
+
+        setTimeout(() => {
+            element.classList.add('flash');
+            setTimeout(() => element.remove(), 1000);
+        }, 1000);
     }
 }
 
-function recoverFragment(id, message) {
-    const alreadyRecovered = hasFragment(id);
-    try {
-        localStorage.setItem(id, 'true');
-    } catch {
-        try {
-            sessionStorage.setItem(id, 'true');
-        } catch {
-            const status = document.querySelector('#fragment-status');
-            status.textContent = 'The fragment was found. This browser has disabled storage, so it cannot be filed.';
-            return false;
+// Shared fragment notification function
+function showFragmentNotification(message) {
+    const notification = document.createElement('div');
+    Object.assign(notification.style, {
+        position: 'fixed',
+        top: '20px',
+        left: '50%',
+        transform: 'translateX(-50%)',
+        background: 'rgba(0, 255, 0, 0.2)',
+        border: '1px solid #00ff00',
+        padding: '15px',
+        color: '#00ff00',
+        fontFamily: 'monospace',
+        zIndex: '1000',
+        animation: 'fadeOut 3s forwards'
+    });
+    notification.textContent = message;
+    document.body.appendChild(notification);
+    setTimeout(() => notification.remove(), 3000);
+    
+    // Check for any fragments
+    checkForFragments();
+}
+
+// Check for any fragments
+function checkForFragments() {
+    const hasAnyFragment = ['fragment_01', 'fragment_02', 'fragment_03']
+        .some(f => localStorage.getItem(f) === 'true');
+    
+    if (hasAnyFragment) {
+        // Show the memories link on the index page
+        const restrictedDiv = document.querySelector('.restricted');
+        if (restrictedDiv) {
+            const memoriesLink = document.querySelector('.hidden');
+            memoriesLink.classList.remove('hidden');
         }
     }
-    if (!alreadyRecovered) {
-        document.querySelector('#fragment-status').textContent = message;
-    }
-    return true;
 }
 
-document.addEventListener('DOMContentLoaded', () => {
-    const archive = document.querySelector('#memories');
-    if (archive) {
-        const count = fragmentIds.filter(hasFragment).length;
-        archive.hidden = count === 0;
-        document.querySelector('#fragment-count').textContent = `${count}/${fragmentIds.length}`;
-    }
-});
+// Check for fragments on page load
+document.addEventListener('DOMContentLoaded', checkForFragments);
+
+// Glitch effect
+function addGlitchEffectTo(selector, probability = 0.1, duration = 200) {
+    const elements = document.querySelectorAll(selector);
+    elements.forEach(element => {
+        if (Math.random() < probability) {
+            element.classList.add('glitch');
+            setTimeout(() => element.classList.remove('glitch'), duration);
+        }
+    });
+}

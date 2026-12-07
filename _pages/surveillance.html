@@ -1,6 +1,5 @@
 ---
 layout: home
-title: Sector surveillance
 permalink: /surveillance
 ---
 <div class="page-background surveillance-bg"></div>
@@ -12,23 +11,23 @@ permalink: /surveillance
             </a>
             <div class="title">
                 <h2><span class="echo">DEPARTMENT</span> OF <span class="echo2">VIRTUE</span></h2>
-                <h1 class="subtitle">SURVEILLANCE <span class="echo">NETWORK</span></h1>
+                <p class="subtitle">SURVEILLANCE <span class="echo">NETWORK</span></p>
                 <p class="warning">[LIVE FEED STATUS: ACTIVE]</p>
             </div>
         </div>
         <div class="surveillance-map">
             <div class="image-container">
                 <img src="{{ site.baseurl }}/assets/images/surveillance/01.jpg" alt="Surveillance Map">
-                <div class="sector-markers" aria-label="Sector map">
-                    <button type="button" class="sector" style="top: 15%; left: 25%;" aria-pressed="false" data-sector="1" aria-label="Sector 1">S1</button>
-                    <button type="button" class="sector" style="top: 30%; left: 20%;" aria-pressed="false" data-sector="2" aria-label="Sector 2">S2</button>
-                    <button type="button" class="sector" style="top: 40%; left: 35%;" aria-pressed="false" data-sector="3" aria-label="Sector 3">S3</button>
-                    <button type="button" class="sector compromised" style="top: 25%; left: 50%;" aria-pressed="false" data-sector="4" aria-label="Sector 4">S4</button>
-                    <button type="button" class="sector compromised" style="top: 45%; left: 55%;" aria-pressed="false" data-sector="5" aria-label="Sector 5">S5</button>
-                    <button type="button" class="sector compromised" style="top: 55%; left: 40%;" aria-pressed="false" data-sector="6" aria-label="Sector 6">S6</button>
-                    <button type="button" class="sector" style="top: 35%; left: 70%;" aria-pressed="false" data-sector="7" aria-label="Sector 7">S7</button>
-                    <button type="button" class="sector compromised" style="top: 65%; left: 65%;" aria-pressed="false" data-sector="8" aria-label="Sector 8">S8</button>
-                    <button type="button" class="sector compromised" style="top: 75%; left: 45%;" aria-pressed="false" data-sector="9" aria-label="Sector 9">S9</button>
+                <div class="sector-markers">
+                    <div class="sector" style="top: 15%; left: 25%;" data-sector="1">S1</div>
+                    <div class="sector" style="top: 30%; left: 20%;" data-sector="2">S2</div>
+                    <div class="sector" style="top: 40%; left: 35%;" data-sector="3">S3</div>
+                    <div class="sector compromised" style="top: 25%; left: 50%;" data-sector="4">S4</div>
+                    <div class="sector compromised" style="top: 45%; left: 55%;" data-sector="5">S5</div>
+                    <div class="sector compromised" style="top: 55%; left: 40%;" data-sector="6">S6</div>
+                    <div class="sector" style="top: 35%; left: 70%;" data-sector="7">S7</div>
+                    <div class="sector compromised" style="top: 65%; left: 65%;" data-sector="8">S8</div>
+                    <div class="sector compromised" style="top: 75%; left: 45%;" data-sector="9">S9</div>
                 </div>
             </div>
             <div class="description">
@@ -38,14 +37,12 @@ permalink: /surveillance
                     <p>Sector 4-6: Neural Monitoring [COMPROMISED]</p>
                     <p>Sector 7: Drone Patrols [ACTIVE]</p>
                     <p>Sector 8: Facial Recognition [<span class="echo">GLITCHED]</span></p>
-                    <p>Sector 9: Relay status [UNATTENDED]</p>
+                    <p>Sector 9: System Failure [RESISTANCE CONTROLLED]</p>
                     <p class="warning">WARNING: Multiple breaches detected</p>
                 </div>
             </div>
             <div class="breach-section">
-                <h3>Recent breaches</h3>
-                <p id="operator-status" role="status">Select a sector to check its relay.</p>
-                <p>Recovered operator note: replay the handoff from sector 1 to 5 to 9.</p>
+                <h3>Recent Breaches</h3>
                 <div class="breach-log">
                     <div class="log-entry">
                         <span class="timestamp">23:47:12</span>
@@ -86,4 +83,4 @@ permalink: /surveillance
     </div>
 </div>
 
-<script defer src="{{ '/assets/js/surveillance.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/surveillance.js' | relative_url }}"></script>

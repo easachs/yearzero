@@ -1,6 +1,5 @@
 ---
 layout: home
-title: Classified files
 permalink: /classified
 ---
 <div class="page-background classified-bg"></div>
@@ -12,97 +11,122 @@ permalink: /classified
             </a>
             <div class="title">
                 <h2>DEPARTMENT OF <span class="key-word">VIRTUE</span></h2>
-                <h1 class="subtitle">CLASSIFIED <span class="echo3">DOCUMENT</span> ARCHIVE</h1>
+                <p class="subtitle">CLASSIFIED <span class="echo3">DOCUMENT</span> ARCHIVE</p>
                 <p class="warning">[RESTRICTED ACCESS - OMEGA CLEARANCE REQUIRED]</p>
             </div>
         </div>
-        <form id="omega-form" class="terminal-form" hidden>
-            <label for="clearance">Omega clearance word</label>
-            <p>Enter the final word of the Department’s name to open Omega records.</p>
-            <input id="clearance" name="clearance" required>
-            <button>Verify clearance</button>
-            <p id="omega-status" role="status"></p>
-        </form>
         <div class="files-container">
-            <div class="classified-file">
+            <div class="classified-file" onclick="decryptFile(this)">
                 <div class="file-header">
                     <div class="file-id">FILE ID: DOV-2027-0531</div>
                     <div class="classification">CLASSIFICATION: RESTRICTED</div>
-                    <button type="button" aria-expanded="false" aria-controls="file-1" hidden>Decrypt record</button>
-                    <p class="decrypt-status" role="status"></p>
+                    <div class="decrypt-status">[CLICK TO DECRYPT]</div>
                 </div>
-                <div class="file-content encrypted" id="file-1" inert>
-                    <h2>Safety Band deployment</h2>
-                    <p>Field staff count a band as issued when the receiving signature is entered. A resident may be marked present before the band has been delivered. The reconciliation office should count signatures and deliveries separately.</p>
+                <div class="file-content encrypted">
+                    <h3>Neural Compliance Program: Phase 1 Results</h3>
+                    <p>Initial deployment of safety bands exceeds expectations. <span class="redacted">93% compliance rate</span> achieved within first month.</p>
+                    <ul>
+                        <li>Memory suppression: <span class="redacted">Highly effective</span></li>
+                        <li>Thought monitoring: <span class="redacted">98% accuracy</span></li>
+                    </ul>
+                    <p class="footnote">Note: Increase voltage in sector 7 by 15%</p>
                 </div>
             </div>
 
-            <div class="classified-file">
+            <div class="classified-file" onclick="decryptFile(this)">
                 <div class="file-header">
                     <div class="file-id">FILE ID: DOV-2028-0892</div>
                     <div class="classification">CLASSIFICATION: OMEGA</div>
-                    <button type="button" aria-expanded="false" aria-controls="file-2" hidden>Decrypt record</button>
-                    <p class="decrypt-status" role="status"></p>
+                    <div class="decrypt-status">[CLICK TO DECRYPT]</div>
                 </div>
-                <div class="file-content encrypted" id="file-2" inert>
-                    <h2>Closure of municipal archives</h2>
-                    <p>The old street registers were transferred to Deep Storage B. Photocopies with visible marginalia were sent separately. Staff were told to request the address on both copies before comparing names.</p>
+                <div class="file-content encrypted">
+                    <h3>Operation: Clean Slate</h3>
+                    <p>Pre-collapse historical records have been successfully <span class="redacted">purged</span>.</p>
+                    <p>All physical archives have been <span class="redacted">sealed or destroyed</span>.</p>
+                    <p>Remaining physical archives:</p>
+                    <ul>
+                        <li><span class="redacted">Deep Storage Facility B</span></li>
+                        <li>Access: <span class="redacted">Department Head Only</span></li>
+                    </ul>
                 </div>
             </div>
 
-            <div class="classified-file">
+            <div class="classified-file" onclick="decryptFile(this)">
                 <div class="file-header">
                     <div class="file-id">FILE ID: DOV-2029-1337</div>
                     <div class="classification">CLASSIFICATION: LEVEL 3</div>
-                    <button type="button" aria-expanded="false" aria-controls="file-3" hidden>Decrypt record</button>
-                    <p class="decrypt-status" role="status"></p>
+                    <div class="decrypt-status">[CLICK TO DECRYPT]</div>
                 </div>
-                <div class="file-content encrypted" id="file-3" inert>
-                    <h2>Sector 9 relay outage</h2>
-                    <p>The relay stopped receiving replies at 06:03. It continued to report nine completed handoffs each hour. All nine carry the same clerk’s initials. The clerk was off duty that morning.</p>
+                <div class="file-content encrypted">
+                    <h3>Operation: Blackout</h3>
+                    <p>Resistance communications intercepted in sectors <span class="redacted">4, 7, and 9</span>.</p>
+                    <p>Deployment status:</p>
+                    <ul>
+                        <li>Neural suppressors: <span class="redacted">Active in all sectors</span></li>
+                        <li>Resistance activity: <span class="redacted">Isolated to sector 9</span></li>
+                    </ul>
+                    <p class="footnote">Priority: Increase patrols in sector 9</p>
                 </div>
             </div>
 
-            <div class="classified-file">
+            <div class="classified-file" onclick="decryptFile(this)">
                 <div class="file-header">
                     <div class="file-id">FILE ID: DOV-2030-0451</div>
                     <div class="classification">CLASSIFICATION: RESTRICTED</div>
-                    <button type="button" aria-expanded="false" aria-controls="file-4" hidden>Decrypt record</button>
-                    <p class="decrypt-status" role="status"></p>
+                    <div class="decrypt-status">[CLICK TO DECRYPT]</div>
                 </div>
-                <div class="file-content encrypted" id="file-4" inert>
-                    <h2>Wearable replacement programme</h2>
-                    <p>The replacement units inherit the prior retention number when fitted. If two residents present the same number, keep their claims open and request duplicate signatures.</p>
+                <div class="file-content encrypted">
+                    <h3>Oracle: Implant Initiative</h3>
+                    <p>Neural implant production increased by <span class="redacted">300%</span>.</p>
+                    <p>Mandatory upgrades to begin next month. Non-compliance will be met with immediate re-education.</p>
+                    <p>Production metrics:</p>
+                    <ul>
+                        <li>Daily output: <span class="redacted">10,000 units</span></li>
+                        <li>Compliance rate: <span class="redacted">99.7%</span></li>
+                        <li>Rejection incidents: <span class="redacted">12 terminated</span></li>
+                    </ul>
                 </div>
             </div>
 
-            <div class="classified-file">
+            <div class="classified-file" onclick="decryptFile(this)">
                 <div class="file-header">
                     <div class="file-id">FILE ID: DOV-2030-0666</div>
                     <div class="classification">CLASSIFICATION: LEVEL 5</div>
-                    <button type="button" aria-expanded="false" aria-controls="file-5" hidden>Decrypt record</button>
-                    <p class="decrypt-status" role="status"></p>
+                    <div class="decrypt-status">[CLICK TO DECRYPT]</div>
                 </div>
-                <div class="file-content encrypted" id="file-5" inert>
-                    <h2>Intercepted call record</h2>
-                    <p>The recording contains both ends of a call. In the official transcript the first voice is marked unknown. In the working copy both voices are marked with the resident’s name.</p>
+                <div class="file-content encrypted">
+                    <h3>Resistance Activity Report</h3>
+                    <p>[INTERCEPTED RESISTANCE BROADCAST]</p>
+                    <p>"The hack is working. Neural blocks failing in sectors <span class="redacted">3, 4, and 7</span>. People are remembering. The truth is spreading. Keep pushing."</p>
+                    <p>Threat assessment:</p>
+                    <ul>
+                        <li>Memory restoration: <span class="redacted">15% and rising</span></li>
+                        <li>Containment status: <span class="redacted">FAILING</span></li>
+                    </ul>
+                    <p class="footnote">PRIORITY ACTION REQUIRED</p>
                 </div>
             </div>
 
-            <div class="classified-file">
+            <div class="classified-file" onclick="decryptFile(this)">
                 <div class="file-header">
                     <div class="file-id">FILE ID: DOV-2030-0777</div>
                     <div class="classification">CLASSIFICATION: OMEGA</div>
-                    <button type="button" aria-expanded="false" aria-controls="file-6" hidden>Decrypt record</button>
-                    <p class="decrypt-status" role="status"></p>
+                    <div class="decrypt-status">[CLICK TO DECRYPT]</div>
                 </div>
-                <div class="file-content encrypted" id="file-6" inert>
-                    <h2>Memory recovery samples</h2>
-                    <p>A recovered account can be attached to its retention number when the original speaker is absent. When one account describes another, preserve both. The second account has been known to outlast the first.</p>
+                <div class="file-content encrypted">
+                    <h3>Memory Recovery Analysis</h3>
+                    <p class="warning">[WARNING: CRITICAL SECURITY BREACH]</p>
+                    <p>Unauthorized memory recovery incidents increasing at <span class="redacted">exponential rate</span>. Safety band malfunctions reported across all sectors.</p>
+                    <p>Critical findings:</p>
+                    <ul>
+                        <li>Neural blocks: <span class="redacted">Degrading rapidly</span></li>
+                        <li>Mass awakening risk: <span class="redacted">IMMINENT</span></li>
+                    </ul>
+                    <p class="footnote">EMERGENCY PROTOCOL DELTA NOW IN EFFECT</p>
                 </div>
             </div>
         </div>
     </div>
 </div>
 
-<script defer src="{{ '/assets/js/classified.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/classified.js' | relative_url }}"></script>
