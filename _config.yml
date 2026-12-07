@@ -1,5 +1,8 @@
+title: Year Zero
+description: A fictional government records terminal about memory, compliance, and the people missing from the official account.
+
 baseurl: "/yearzero"
-url: "https://easachs.github.io"
+url: "https://www.easachs.com"
 google_analytics: "G-RS80H21YWV"
 plugins:
   - jekyll-feed

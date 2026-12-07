@@ -1,5 +1,6 @@
 ---
 layout: home
+title: The Collapse report
 permalink: /collapse
 ---
 <div class="page-background collapse-bg"></div>
@@ -11,7 +12,7 @@ permalink: /collapse
             </a>
             <div class="title">
                 <h2><span class="echo3">DEPARTMENT</span> OF VIRTUE</h2>
-                <p class="subtitle">INCIDENT REPORT: THE <span class="echo">COLLAPSE</span></p>
+                <h1 class="subtitle">INCIDENT REPORT: THE <span class="echo">COLLAPSE</span></h1>
                 <p class="warning">[CLASSIFIED - LEVEL 5 CLEARANCE REQUIRED]</p>
             </div>
         </div>
@@ -29,6 +30,13 @@ permalink: /collapse
                 </div>
             </div>
         </div>
+        <form id="report-override" class="terminal-form" hidden>
+            <label for="override">Original filing word</label>
+            <p>The <a href="{{ '/truth' | relative_url }}">intercepted broadcast</a> ends with the word used to restore the original report.</p>
+            <input id="override" name="override" required>
+            <button>Restore original</button>
+            <p id="report-result" role="status"></p>
+        </form>
         <div class="journal">
             <div class="journal-header">
                 <h3>RECOVERED LOG <span class="echo3">ENTRIES</span></h3>
@@ -37,37 +45,37 @@ permalink: /collapse
             <div class="entry visible">
                 <h2>Entry 29: The First Cracks</h2>
                 <div class="timestamp">2029-03-15 23:47</div>
-                <p>Neural suppressors are failing in Sector 9. People are beginning to remember.</p>
+                <p>Neural suppressors are failing in Sector 9. Three people reported the same missing hour.</p>
                 <p>The <span class="echo">experiments</span>, the disappearances. The <span class="key-word">truth</span>.</p>
             </div>
 
-            <div class="entry">
+            <div class="entry visible">
                 <h2>Entry 34: The Fall of Sector <span class="echo3">9</span></h2>
                 <div class="timestamp">2029-04-02 03:12</div>
                 <p>The streets are empty. The air is thick with ash. The Department has abandoned us.</p>
             </div>
 
-            <div class="entry">
+            <div class="entry visible">
                 <h2>Entry 52: The Resistance Rises</h2>
                 <div class="timestamp">2029-05-17 19:23</div>
-                <p>We found each other in the ruins. Together, we will rebuild. <span class="echo2">Together, we</span> will resist.</p>
+                <p>They started marking the doors from the inside. The marks continued on doors that had already been sealed.</p>
             </div>
 
-            <div class="entry corrupted">
+            <div class="entry visible corrupted">
                 <h2>Entry <span class="echo">[CORRUPTED]:</span> Emergency Broadcast</h2>
                 <div class="timestamp">[DATA EXPUNGED]</div>
                 <p>ALERT: Mass neural network failure detected. Emergency protocols initiated.</p>
                 <p>Citizens are advised to <span class="echo2">[SIGNAL LOST]</span> ... resist ... [TRANSMISSION TERMINATED]</p>
             </div>
 
-            <div class="entry">
+            <div class="entry visible">
                 <h2>Entry 67: The Unraveling</h2>
                 <div class="timestamp">2029-07-13 04:17</div>
-                <p>Found a way to <span class="echo2">decrypt</span> the old records. The key is in our memories.</p>
-                <p>[They can't hide the <span class="echo3">truth</span> forever.]</p>
+                <p>The last report has two timestamps. We can restore the first if the unattended broadcast survives.</p>
+
             </div>
         </div>
     </div>
 
-    <script src="{{ '/assets/js/collapse.js' | relative_url }}"></script>
+    <script defer src="{{ '/assets/js/collapse.js' | relative_url }}"></script>
 </div>
